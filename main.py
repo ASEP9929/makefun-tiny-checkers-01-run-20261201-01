@@ -14,7 +14,7 @@ for i in range(32):
 RB=[0,2,4,7,11,17,26,40]
 CC=[3-int(abs(C[i]-3.5)) for i in range(32)]
 PK=[4-int(abs(C[i]-3.5))-int(abs(R[i]-3.5)) for i in range(32)]
-BUD=32000
+BUD=16000
 N=0
 TT={}
 KI=[(0,0)]*48
@@ -103,7 +103,7 @@ def choose(b,sd,legal):
  TT={};HI=[[0]*32 for _ in range(32)];KI=[(0,0)]*48;best=legal[0]
  N=0
  for d in range(1,13):
-  if d>1 and N>BUD*3//5: break
+  if d>1 and N>BUD*1//2: break
   try:
    sc=-10**9;mv=None;a=-10**9
    for m in [best]+[x for x in legal if x!=best]:
