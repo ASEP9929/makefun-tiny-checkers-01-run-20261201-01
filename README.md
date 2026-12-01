@@ -1,8 +1,8 @@
 # Tiny Checkers — strongest checkers engine in 4 KB of Python
 
 [![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/rank/ASEP9929/makefun-tiny-checkers-01-run-20261201-01.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/reward/ASEP9929/makefun-tiny-checkers-01-run-20261201-01.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/ASEP9929/makefun-tiny-checkers-01-run-20261201-01/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/ASEP9929/makefun-tiny-checkers-01-run-20261201-01/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 
 Entry for [tiny-checkers-01-run-20261201](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 on make.fun: the strongest checkers engine in 4 KB of Python.
